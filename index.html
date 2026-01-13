@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Virat Kohli – The King of Modern Cricket</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Roboto',sans-serif;
+  background:#f4f4f4;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+.navbar{background:black;}
+.navbar-toggler{border:none;}
+.navbar-toggler:focus{box-shadow:none;}
+.toggler-icon{
+  width:30px;height:3px;background:white;
+  display:block;margin:6px 0;transition:0.4s;
+}
+.navbar-toggler.open .top{transform:rotate(45deg) translate(6px,6px);}
+.navbar-toggler.open .middle{opacity:0;}
+.navbar-toggler.open .bottom{transform:rotate(-45deg) translate(6px,-6px);}
+.collapse{transition:0.4s}
+
+/* HERO */
+#hero{
+  min-height:100vh;
+  background:linear-gradient(to right,#007bff,#000);
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+#hero img{
+  width:200px;height:200px;
+  border-radius:50%;
+  border:5px solid gold;
+  margin-bottom:15px;
+}
+
+/* SECTIONS */
+section{padding:80px 20px;}
+h2{text-align:center;color:#007bff;margin-bottom:30px}
+
+/* ABOUT */
+#about{background:white;}
+#about p{max-width:800px;margin:auto;text-align:center}
+
+/* STATS */
+#stats{background:#f4f4f4}
+.stat-card{
+  background:white;
+  border:3px solid #007bff;
+  border-radius:10px;
+  padding:20px;
+}
+.stat-card h4{text-align:center}
+.stat-card ul{list-style:none;padding:0}
+.stat-card li{margin:6px 0}
+.stat-card i{color:#007bff}
+
+/* RECORDS */
+#records{background:white}
+.record{
+  background:#f4f4f4;
+  border-left:6px solid gold;
+  padding:15px;
+  margin-bottom:15px;
+}
+.record i{color:#007bff;margin-right:8px}
+
+/* GALLERY */
+#gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* NEWS */
+#news{background:white}
+.news{
+  background:#f4f4f4;
+  border-radius:10px;
+  padding:15px;
+  margin-bottom:15px;
+}
+
+/* FAN MESSAGE */
+#contact{background:#f4f4f4}
+.fan-box{
+  background:white;
+  border:3px solid #007bff;
+  border-radius:10px;
+  padding:25px;
+  max-width:600px;
+  margin:auto;
+}
+
+/* FOOTER */
+footer{
+  background:black;color:white;
+  text-align:center;padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white fw-bold">VK</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"
+    onclick="this.classList.toggle('open')">
+      <span class="toggler-icon top"></span>
+      <span class="toggler-icon middle"></span>
+      <span class="toggler-icon bottom"></span>
+    </button>
+  </div>
+
+  <div class="collapse bg-black text-center" id="menu">
+    <ul class="navbar-nav py-3">
+      <li><a class="nav-link text-white" href="#hero">Home</a></li>
+      <li><a class="nav-link text-white" href="#about">About</a></li>
+      <li><a class="nav-link text-white" href="#stats">Stats</a></li>
+      <li><a class="nav-link text-white" href="#records">Records</a></li>
+      <li><a class="nav-link text-white" href="#gallery">Gallery</a></li>
+      <li><a class="nav-link text-white" href="#news">News</a></li>
+      <li><a class="nav-link text-white" href="#contact">Fan Messages</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg">
+  <h1>Virat Kohli</h1>
+  <p>The King of Modern Cricket</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Virat Kohli</h2>
+<p>
+Virat Kohli, born on November 5, 1988, in Delhi, India, is one of the greatest cricketers of all time. He started his cricket journey at a young age, debuting for India in 2008. Known for his aggressive batting style, leadership as captain, and numerous records, Kohli has revolutionized modern cricket. His achievements include being the fastest batsman to reach 10,000 ODI runs and leading India to multiple ICC victories.
+</p>
+</section>
+
+<!-- CAREER STATS -->
+<section id="stats">
+<h2>Career Stats</h2>
+<div class="container">
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ Tests</h4>
+<ul>
+<li>Matches: 123</li>
+<li>Runs: 9,230</li>
+<li>Average: 49.29</li>
+<li>Centuries: 30</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ ODIs</h4>
+<ul>
+<li>Matches: 308</li>
+<li>Runs: 14,597</li>
+<li>Average: 59.07</li>
+<li>Centuries: 53</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="stat-card">
+<h4>⚾️ T20Is</h4>
+<ul>
+<li>Matches: 125</li>
+<li>Runs: 4,188</li>
+<li>Average: 48.65</li>
+<li>Centuries: 1</li>
+</ul>
+</div>
+</div>
+<!-- IPL STATS -->
+<section id="ipl-stats">
+  <h2>IPL Career Stats (Royal Challengers Bengaluru)</h2>
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🏟 Matches</h4>
+          <ul>
+            <li>Total Matches: 264+</li>
+            <li>Total Innings: 256+</li>
+            <li>Runs Scored: 8,550+</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🔥 Batting</h4>
+          <ul>
+            <li>Highest Score: 113*</li>
+            <li>Average: 39.5</li>
+            <li>Strike Rate: 132.7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="stat-card">
+          <h4>🏆 Milestones</h4>
+          <ul>
+            <li>Centuries: 8</li>
+            <li>Fifties: 62</li>
+            <li>Most Fours in IPL History</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</div>
+</div>
+</section>
+
+<!-- RECORDS -->
+<section id="records">
+<h2>Records & Achievements</h2>
+<div class="container">
+<div class="record"><i class="fas fa-trophy"></i> <strong>Fastest to 10,000 ODI Runs:</strong> Achieved in 205 innings.</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>ICC ODI Player of the Year:</strong> Won multiple times (2012, 2017, 2018).</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>World Cup Victories:</strong> Led India to 2008 under-19 World Cup win as captain.</div>
+<div class="record"><i class="fas fa-trophy"></i> <strong>Most Centuries in ODIs:</strong> 43, surpassing Sachin Tendulkar.</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="container">
+<div class="row g-3">
+<div class="col-md-3"><img src="https://i0.wp.com/crictoday.com/wp-content/uploads/2022/09/virat-kohli-8.png"></div>
+<div class="col-md-3"><img src="https://images.hindustantimes.com/img/2022/01/15/1600x900/kohli-blazer-getty_1642252883819_1642252890472.jpg"></div>
+<div class="col-md-3"><img src="https://img.cricketnmore.com/uploads/2020/02/Virat-Kohli-Fielding.jpg"></div>
+<div class="col-md-3"><img src="https://www.livemint.com/lm-img/img/2025/03/16/original/ANI-20250310280-0_1742107495516.jpg"></div>
+</div>
+</div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+<h2>News & Updates</h2>
+<div class="container">
+<div class="news"><h5>🔥 Latest Match</h5><p>Kohli played a match-winning knock.</p></div>
+<div class="news"><h5>🏆 Record Update</h5><p>Another milestone added to his legendary career.</p></div>
+</div>
+</section>
+
+<!-- FAN MESSAGE -->
+<section id="contact">
+<h2>Fan Messages</h2>
+<div class="fan-box">
+<form>
+<input class="form-control mb-3" placeholder="Your Name" required>
+<input class="form-control mb-3" type="email" placeholder="Email" required>
+<textarea class="form-control mb-3" rows="4" placeholder="Your Message for Virat" required></textarea>
+<button class="btn btn-primary w-100">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+© 2025 Virat Kohli Fan Page
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
